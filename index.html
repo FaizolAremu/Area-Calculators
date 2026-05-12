@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Area Calculators</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section class="hero">
+        <h1>Geometry Area Calculators</h1>
+        <p>Quickly calculate the area of different shapes with a clean modern interface.</p>
+    </section>
+
+
+    <section class="calculator-grid">
+
+        <!-- Triangle -->
+        <div class="shape-card">
+            <h2>Triangle</h2>
+
+            <input type="number" id="triangleBase" placeholder="Base">
+            <input type="number" id="triangleHeight" placeholder="Height">
+
+            <button onclick="triangleArea()">Calculate</button>
+
+            <p id="triangleResult"></p>
+        </div>
+
+
+
+        <!-- Square -->
+        <div class="shape-card">
+            <h2>Square</h2>
+
+            <input type="number" id="squareSide" placeholder="Side Length">
+
+            <button onclick="squareArea()">Calculate</button>
+
+            <p id="squareResult"></p>
+        </div>
+
+
+
+        <!-- Circle -->
+        <div class="shape-card">
+            <h2>Circle</h2>
+
+            <input type="number" id="circleRadius" placeholder="Radius">
+
+            <button onclick="circleArea()">Calculate</button>
+
+            <p id="circleResult"></p>
+        </div>
+
+
+
+        <!-- Quadrilateral -->
+        <div class="shape-card">
+            <h2>Quadrilateral</h2>
+
+            <input type="number" id="quadLength" placeholder="Length">
+            <input type="number" id="quadBreadth" placeholder="Breadth">
+
+            <button onclick="quadrilateralArea()">Calculate</button>
+
+            <p id="quadrilateralResult"></p>
+        </div>
+
+
+
+        <!-- Rhombus -->
+        <div class="shape-card">
+            <h2>Rhombus</h2>
+
+            <input type="number" id="rhombusDiagonal1" placeholder="Diagonal 1">
+            <input type="number" id="rhombusDiagonal2" placeholder="Diagonal 2">
+
+            <button onclick="rhombusArea()">Calculate</button>
+
+            <p id="rhombusResult"></p>
+        </div>
+
+
+
+        <!-- Trapezium -->
+        <div class="shape-card">
+            <h2>Trapezium</h2>
+
+            <input type="number" id="trapeziumA" placeholder="Parallel Side A">
+
+            <input type="number" id="trapeziumB" placeholder="Parallel Side B">
+
+            <input type="number" id="trapeziumHeight" placeholder="Height">
+
+            <button onclick="trapeziumArea()">Calculate</button>
+
+            <p id="trapeziumResult"></p>
+        </div>
+
+
+
+        <!-- Parallelogram -->
+        <div class="shape-card">
+            <h2>Parallelogram</h2>
+
+            <input type="number" id="parallelogramBase" placeholder="Base">
+
+            <input type="number" id="parallelogramHeight" placeholder="Height">
+
+            <button onclick="parallelogramArea()">Calculate</button>
+
+            <p id="parallelogramResult"></p>
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

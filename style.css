@@ -1,0 +1,191 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: Arial, sans-serif;
+  background: #f4f1ea;
+  color: #222;
+  padding: 50px 25px;
+}
+
+
+
+/* Hero */
+
+.hero{
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.hero h1{
+  font-size: 60px;
+  margin-bottom: 15px;
+  color: #1f2937;
+}
+
+.hero p{
+  color: #6b7280;
+  font-size: 18px;
+}
+
+
+
+/* Grid */
+
+.calculator-grid{
+  max-width: 1300px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+
+  gap: 30px;
+}
+
+
+
+/* Card */
+
+.shape-card{
+  background: white;
+
+  padding: 30px;
+
+  border-radius: 24px;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+
+  transition: 0.3s;
+}
+
+.shape-card:hover{
+  transform: translateY(-6px);
+}
+
+
+
+/* Different top borders */
+
+.shape-card:nth-child(1){
+  border-top: 6px solid #ef4444;
+}
+
+.shape-card:nth-child(2){
+  border-top: 6px solid #f59e0b;
+}
+
+.shape-card:nth-child(3){
+  border-top: 6px solid #10b981;
+}
+
+.shape-card:nth-child(4){
+  border-top: 6px solid #3b82f6;
+}
+
+.shape-card:nth-child(5){
+  border-top: 6px solid #8b5cf6;
+}
+
+.shape-card:nth-child(6){
+  border-top: 6px solid #ec4899;
+}
+
+.shape-card:nth-child(7){
+  border-top: 6px solid #14b8a6;
+}
+
+
+
+/* Text */
+
+.shape-card h2{
+  margin-bottom: 20px;
+  font-size: 28px;
+  color: #111827;
+}
+
+
+
+/* Inputs */
+
+.shape-card input{
+  width: 100%;
+  padding: 15px;
+
+  margin-bottom: 15px;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 12px;
+
+  font-size: 16px;
+
+  transition: 0.3s;
+
+  background: #fafafa;
+}
+
+.shape-card input:focus{
+  outline: none;
+
+  border-color: #6366f1;
+
+  background: white;
+}
+
+
+
+/* Button */
+
+.shape-card button{
+  width: 100%;
+
+  padding: 15px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: #111827;
+
+  color: white;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.shape-card button:hover{
+  background: #374151;
+}
+
+
+
+/* Result */
+
+.shape-card p{
+  margin-top: 20px;
+
+  font-size: 20px;
+  font-weight: 600;
+
+  color: #111827;
+}
+
+
+
+/* Responsive */
+
+@media(max-width:768px){
+
+  .hero h1{
+    font-size: 42px;
+  }
+
+}
